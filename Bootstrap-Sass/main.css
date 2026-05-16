@@ -1,0 +1,106 @@
+body {
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.carousel-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #b20710;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.carousel-fullscreen {
+  height: calc(100vh - 50px);
+  -o-object-fit: contain;
+     object-fit: contain;
+  width: 100%;
+}
+
+.parallax-header {
+  height: 60vh;
+  background-image: url("../assets/base.webp");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 3px solid #b20710;
+}
+
+.fade-in-up {
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  color: white;
+  transition: all 0.4s ease-in-out;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(178, 7, 16, 0.3);
+}
+
+.btn-danger {
+  background-color: #b20710;
+  border: none;
+}
+
+/* =========================================
+   ESTILOS PARA SECUNDARIA.HTML
+   ========================================= */
+.parallax-hero {
+  height: 70vh;
+  background-image: url("../assets/8mile.jpg");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.animate-fade {
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.btn-shady-custom {
+  background-color: transparent;
+  color: #b20710;
+  border: 2px solid #b20710;
+  padding: 10px 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.4s ease-in-out;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn-shady-custom:hover {
+  background-color: #b20710;
+  color: #ffffff;
+  box-shadow: 0 0 15px rgba(178, 7, 16, 0.5);
+}/*# sourceMappingURL=main.css.map */

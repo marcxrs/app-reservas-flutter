@@ -1,0 +1,128 @@
+// Variables
+$primary-black: #0a0a0a;
+$accent-red: #b20710;
+$text-gray: #e5e5e5;
+$transition-smooth: all 0.4s ease-in-out;
+
+// Mixin para efectos de hover
+@mixin card-hover {
+  transition: $transition-smooth;
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba($accent-red, 0.3);
+  }
+}
+
+body {
+  background-color: $primary-black;
+  color: $text-gray;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.carousel-text {
+font-size: 2.5rem;
+font-weight: bold;
+color: $accent-red;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+// Clase para hacer el carrusel a pantalla completa
+.carousel-fullscreen {
+  height: calc(100vh - 50px); // Restamos el alto aproximado del navbar
+  object-fit: contain;
+  width: 100%;
+}
+
+
+// Requisito: Efecto Paral·laxi
+.parallax-header {
+  height: 60vh;
+  background-image: url('../assets/base.webp');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 3px solid $accent-red;
+}
+
+// Requisito: Animación
+.fade-in-up {
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  color: white;
+  @include card-hover;
+}
+
+.btn-danger {
+  background-color: $accent-red;
+  border: none;
+}
+
+/* =========================================
+   ESTILOS PARA SECUNDARIA.HTML
+   ========================================= */
+
+// Efecto Parallax específico para la cabecera secundaria
+.parallax-hero {
+  height: 70vh;
+  // Asegúrate de que la ruta apunte a donde tienes las imágenes realmente
+  background-image: url('../assets/8mile.jpg'); 
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Animación de opacidad
+.animate-fade {
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+// Botón personalizado con los colores de la paleta
+.btn-shady-custom {
+  background-color: transparent;
+  color: $accent-red;
+  border: 2px solid $accent-red;
+  padding: 10px 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: $transition-smooth;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $accent-red;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba($accent-red, 0.5);
+  }
+}

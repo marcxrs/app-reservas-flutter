@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "sass:watch": "sass 01-Bootstrap-Sass/scss/main.scss 01-Bootstrap-Sass/css/main.css --watch",
+    "tailwind:watch": "npx tailwindcss -i ./02-Tailwind-Project/src/input.css -o ./02-Tailwind-Project/dist/output.css --watch"
+  }
+}

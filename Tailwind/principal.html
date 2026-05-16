@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Eminem - Navegació Principal</title>
+</head>
+<body class="bg-zinc-950 text-white min-h-screen flex flex-col justify-center">
+
+  <header class="text-center py-12 px-4 mt-8">
+    <h1 class="text-5xl md:text-7xl font-black text-red-600 tracking-tighter uppercase drop-shadow-md">Shady Records</h1>
+    <p class="text-zinc-400 mt-4 text-lg font-light">Navega per l'univers de Marshall Mathers</p>
+  </header>
+
+  <main class="container mx-auto px-10 pb-16 flex-grow flex items-center justify-center">
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl">
+      
+      <a href="landing.html" class="block bg-zinc-900 rounded-2xl overflow-hidden shadow-2xl border border-zinc-800 hover:border-red-600 hover:ring-2 hover:ring-red-600 transition-all duration-300 transform hover:-translate-y-2 group flex flex-col h-full">
+        <img src="../assets/eminem1.webp" class="w-full h-64 object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Landing">
+        <div class="p-8 flex-grow flex flex-col">
+          <h2 class="text-2xl font-bold mb-3 text-white">Inici (Landing)</h2>
+          <p class="text-zinc-400 text-sm mb-4">Torna a la pantalla de benvinguda de Slim Shady.</p>
+          <span class="mt-auto text-red-500 font-bold text-sm uppercase tracking-wide group-hover:text-red-400">Accedir &rarr;</span>
+        </div>        
+      </a>
+
+      <a href="../Bootstrap-Sass/index.html" class="block bg-zinc-900 rounded-2xl overflow-hidden shadow-2xl border border-zinc-800 hover:border-red-600 hover:ring-2 hover:ring-red-600 transition-all duration-300 transform hover:-translate-y-2 group flex flex-col h-full">
+        <img src="../assets/SlimShady.jpg" class="w-full h-64 object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Projecte Bootstrap">
+        <div class="p-8 flex-grow flex flex-col">
+          <h2 class="text-2xl font-bold mb-3 text-white">Projecte Principal</h2>
+          <p class="text-zinc-400 text-sm mb-4">Explora la discografia completa amb Bootstrap, Sass i efectes Paral·laxi.</p>
+          <span class="mt-auto text-red-500 font-bold text-sm uppercase tracking-wide group-hover:text-red-400">Accedir &rarr;</span>
+        </div>
+      </a>
+
+      <a href="contacte.html" class="block bg-zinc-900 rounded-2xl overflow-hidden shadow-2xl border border-zinc-800 hover:border-red-600 hover:ring-2 hover:ring-red-600 transition-all duration-300 transform hover:-translate-y-2 group flex flex-col h-full">
+        <img src="../assets/contacto.jpg" class="w-full h-64 object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Contacte">
+        <div class="p-8 flex-grow flex flex-col">
+          <h2 class="text-2xl font-bold mb-3 text-white">Contacte</h2>
+          <p class="text-zinc-400 text-sm mb-4">Formulari de contacte creat exclusivament amb utilitats de Tailwind CSS.</p>
+          <span class="mt-auto text-red-500 font-bold text-sm uppercase tracking-wide group-hover:text-red-400">Accedir &rarr;</span>
+        </div>
+      </a>
+
+    </div>
+  </main>
+</body>
+</html>

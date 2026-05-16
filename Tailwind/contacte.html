@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Eminem - Contacte</title>
+</head>
+<body class="bg-zinc-950 text-white min-h-screen flex flex-col">
+
+  <nav class="p-6 border-b border-zinc-800 flex justify-between items-center bg-zinc-950/90 backdrop-blur-sm">
+    <h1 class="text-2xl font-bold text-red-600">SHADY RECORDS</h1>
+    <div class="space-x-6 text-sm font-bold uppercase">
+      <a href="landing.html" class="hover:text-red-500 transition">Landing</a>
+      <a href="principal.html" class="hover:text-red-500 transition">Principal</a>
+    </div>
+  </nav>
+
+  <main class="flex-grow flex items-center justify-center p-6 sm:p-10">
+    <div class="w-full max-w-lg bg-zinc-900 p-8 rounded-2xl shadow-2xl border-t-4 border-red-600">
+      <h2 class="text-3xl font-black mb-6 uppercase tracking-tighter text-center">Contacta amb nosaltres</h2>
+      
+      <form class="space-y-6">
+        <div>
+          <label class="block text-sm font-bold text-zinc-400 mb-2">Nom</label>
+          <input type="text" class="w-full bg-zinc-950 border border-zinc-700 rounded-lg p-3 text-white focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 transition" placeholder="Stan">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-bold text-zinc-400 mb-2">Correu Electrònic</label>
+          <input type="email" class="w-full bg-zinc-950 border border-zinc-700 rounded-lg p-3 text-white focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 transition" placeholder="stan@example.com">
+        </div>
+
+        <div>
+          <label class="block text-sm font-bold text-zinc-400 mb-2">Missatge</label>
+          <textarea rows="4" class="w-full bg-zinc-950 border border-zinc-700 rounded-lg p-3 text-white focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 transition" placeholder="Dear Slim, I wrote you but you still ain't callin'..."></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-red-600 text-white font-bold py-3 rounded-lg hover:bg-red-700 hover:scale-105 transition-all duration-300">
+          Enviar Missatge
+        </button>
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eminem Tribute Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-danger fw-bold" href="../Tailwind/principal.html">EMINEM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../Bootstrap-Sass/secundaria.html">Biografia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#discos">Discos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Tailwind/contacte.html">Contacte</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <div class="carousel-item active bg-black">
+                    <img src="../assets/slim shady.jpg" class="d-block w-100 carousel-fullscreen" alt="Eminem Joven">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="carousel-text">The Slim Shady Era</h2>
+                    </div>
+                </div>
+                <div class="carousel-item bg-black">
+                    <img src="../assets/8mile.jpg" class="d-block w-100 carousel-fullscreen" alt="8 Mile Movie">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="carousel-text">8 Mile: De Detroit al Món</h2>
+                    </div>
+                </div>
+                <div class="carousel-item bg-black">
+                    <img src="../assets/eminem1.webp" class="d-block w-100 carousel-fullscreen" alt="Eminem Actual">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="carousel-text">Eminem</h2>
+                    </div>
+                </div>
+                <div class="carousel-item bg-black">
+                    <img src="../assets/Lose_Yourself.jpg" class="d-block w-100 carousel-fullscreen" alt="Loose Yourself">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="carousel-text">Loose Yourself</h2>
+                    </div>
+                </div>
+                <div class="carousel-item bg-black">
+                    <img src="../assets/stan.jpg" class="d-block w-100 carousel-fullscreen" alt="Stan ft. Dido">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="carousel-text">Stan</h2>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+        <div class="parallax-header fade-in-up">
+            <h1 class="display-1 fw-bold text-white shadow-lg">LEGACY</h1>
+        </div>
+
+        <div class="container my-5" id="discos">
+            <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card h-100 bg-dark text-white border-secondary shadow">
+                        <img src="../assets/SlimShady.jpg" class="card-img-top" style="height: 350px; object-fit: cover; object-position: center;" alt="Slim Shady LP">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-danger">The Slim Shady LP</h5>
+                            <p class="card-text text-light">El debut que va desafiar les convencions socials a través de Slim Shady.</p>
+                            
+                            <div class="mt-auto">
+                                <button class="btn btn-outline-danger w-100 fw-bold text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#info1" aria-expanded="false" aria-controls="info1">
+                                    Més Informació
+                                </button>
+                                <div class="collapse mt-3" id="info1">
+                                    <div class="card card-body bg-black border-danger text-light small">
+                                        Presenta el seu personatge violent i sarcàstic. Inclou èxits com "My Name Is" i va guanyar el Grammy al Millor Àlbum de Rap.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card h-100 bg-dark text-white border-secondary shadow">
+                        <img src="../assets/MarshallMathers.jpg" class="card-img-top" style="height: 350px; object-fit: cover; object-position: center;" alt="MMLP">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-danger">The Marshall Mathers LP</h5>
+                            <p class="card-text text-light">La seua obra mestra. Una resposta agressiva i introspectiva a la fama.</p>
+                            
+                            <div class="mt-auto">
+                                <button class="btn btn-outline-danger w-100 fw-bold text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#info2" aria-expanded="false" aria-controls="info2">
+                                    Més Informació
+                                </button>
+                                <div class="collapse mt-3" id="info2">
+                                    <div class="card card-body bg-black border-danger text-light small">
+                                        Inclou "Stan" i "The Real Slim Shady". És un dels àlbums més venuts en la història del hip-hop.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card h-100 bg-dark text-white border-secondary shadow">
+                        <img src="../assets/8mile.jpg" class="card-img-top" style="height: 350px; object-fit: cover; object-position: center;" alt="8 Mile">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-danger">8 Mile Soundtrack</h5>
+                            <p class="card-text text-light">Banda sonora original de la pel·lícula basada en els seus inicis a Detroit.</p>
+                            
+                            <div class="mt-auto">
+                                <button class="btn btn-outline-danger w-100 fw-bold text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#info3" aria-expanded="false" aria-controls="info3">
+                                    Més Informació
+                                </button>
+                                <div class="collapse mt-3" id="info3">
+                                    <div class="card card-body bg-black border-danger text-light small">
+                                        El seu tema principal "Lose Yourself" va guanyar l'Òscar a Millor Cançó Original en 2003.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-center py-4 border-top border-danger mt-5">
+        <p class="mb-0 text-white">Projecte Institut © 2026 | Basat en el llegat de Marshall Mathers</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
